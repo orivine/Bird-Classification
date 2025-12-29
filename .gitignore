@@ -1,0 +1,8 @@
+*.log
+*.jpg
+*.txt
+*.zip
+*.pth
+*.pyc
+*.png
+Swin-Transformer-main
